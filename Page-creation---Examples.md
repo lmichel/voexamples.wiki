@@ -30,6 +30,9 @@ _title.txt:_
 ```text
 My Title
 ```
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/title_1.png"  width="40%" height="30%">
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/title_2.png"  width="40%" height="30%">
+
 ## Description
 The description component contains explanations about the page subject, or anything else.
 
@@ -39,6 +42,9 @@ Here is an awesome description
 
 It can goes on several lines too!
 ```
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/description_1.png"  width="60%" height="30%">
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/description_2.png"  width="60%" height="30%">
+
 > You can have as much description componenent as you want in a page, as long as an index file is present and thoses descriptions are described in it.
 
 > If the name of your component is strictly `description.txt` the content of the file will be displayed as the abstract in the page list (see this example)
@@ -49,6 +55,8 @@ _usage.txt:_
 ```text
 Here is a blank usage text
 ```
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/usage.png"  width="40%" height="30%">
+
 ## Query
 The query component is used to display a code block according to implemented syntax, such as XML.
 
@@ -58,13 +66,71 @@ _query.txt_
 <!-- This is an example query in a .txt file ! -->
 ```
 
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/query_1.png"  width="40%" height="30%">
+
 _query.xml_
 ```xml
 <!-- This is an example query in a .xml file ! -->
 ```
+
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/query_2.png"  width="40%" height="30%">
+
 > Note that if you use `.txt` file format for XML, you'll have to specify the xml version in the header just like the example above. If you specify the according extension of your query, this addition is no longer mandatory.
 ## Step Query
 The step query component is useful to display step by step a demonstration of a code block. 
 It is composed of a [description](#description) and a [query](#query) for each step.
+
+To add this component to the web page, you'll need to create a new folder containing `stepquery` in its name, with an [index](#index) in it to describe the order of the steps. Here is the content of this newly created folder:
+
+```
+myPage/
+├── title.txt
+├── description.txt 
+├── index.txt                 
+└── stepquery/
+    ├── description_1.txt
+    ├── description_2.txt
+    ├── description_3.txt
+    ├── index.txt
+    ├── query_1.xml
+    ├── query_2.xml
+    └── query_3.xml
+```
+
+_stepquery/index.txt:_
+```
+description_1.txt
+query_1.xml
+description_2.txt
+query_2.xml
+description_3.txt
+query_3.xml
+```
+
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/stepquery_1.png"  width="40%" height="30%">
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/stepquery_2.png"  width="40%" height="30%">
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/stepquery_3.png"  width="40%" height="30%">
+
 ## Image
+To add an image component, simply add the image file into the page directory.
+
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/image_1.png"  width="40%" height="30%">
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/image_2.png"  width="40%" height="30%">
+
+> Note that the format detected by the website are only `.jpg` and `.png`.
+
+> Don't forget to add the image file name into the index at the position you want it to be displayed.
 ## URI
+This component allow users to put URI to either a file within the page directory, or a URL to a website.
+
+
+_uri.txt_
+```
+https://www.website.example.com/test/
+```
+
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/uri.png"  width="40%" height="30%">
+
+> Note that this component will act as the default component for every file specified in the index which are note detected by any else component. (For example `.xml` file which does not contains `query` in its name.)
+
+
