@@ -9,6 +9,7 @@
      - [Step Query](#step-query)
      - [Image](#image)
      - [URI](#Uri)
+3. [Overview](#overview)
 # Foreword
 
 To document the virtual observatory, this site offers a section to present examples.
@@ -139,5 +140,9 @@ https://www.website.example.com/test/
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/uri.png"  width="40%" height="30%">
 
 > Note that this component will act as the default component for every file specified in the index which are note detected by any else component. (For example `.xml` file which does not contains `query` in its name.)
+
+# Overview
+
+![Overview](https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/overview.png)
 
 
