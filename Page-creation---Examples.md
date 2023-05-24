@@ -11,6 +11,13 @@
      - [URI](#Uri)
 # Foreword
 
+To document the virtual observatory, this site offers a section to present examples.
+In order to be able to add to this section, it is necessary to establish a universal system where it is possible for everyone to add various examples.
+
+This system translates into the addition of text and image files directly into the web page content directories, where the formatting will be prepared automatically.
+
+The text files are represented in the form of components, which will be the following:
+
 # How to create a new page of examples
 ## Index
 The index is a text file containing the display order of all the components created for the page, the syntax of this file goes like so:
@@ -47,7 +54,7 @@ It can goes on several lines too!
 
 > You can have as much description componenent as you want in a page, as long as an index file is present and thoses descriptions are described in it.
 
-> If the name of your component is strictly `description.txt` the content of the file will be displayed as the abstract in the page list (see this example)
+> If the name of your component is strictly `description.txt` the content of the file will be displayed as the abstract in the page list (see [this image](https://raw.githubusercontent.com/lmichel/voexamples/julien_dev/wiki_img/description_2.png))
 ## Usage
 The usage component contains explanations about anything, or anything else.
 
