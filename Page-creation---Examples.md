@@ -31,6 +31,12 @@ element-type_name_2
 element-type_name_N 
 ```
 > Here, the `element-type_name_1` will be displayed the first and `element-type_name_N` the last.
+
+**Be aware that the `index.txt` file is mandatory unless you only have only one or none of the following components:**
+* [Description](#Description)
+* [Usage](#Usage)
+* [Query (in .txt format)](#Query)
+
 ## Title
 The title component will be the title of the page displayed in the use cases and examples page list and at the top of the example.
 
@@ -114,6 +120,8 @@ query_2.xml
 description_3.txt
 query_3.xml
 ```
+
+**Note that the `index.txt` file within the stepquery folder is mandatory and works the same way as any [index](#index) file but for the files in this subdirectory. It does not replace the `index.txt` present in the root folder.**
 
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/stepquery_1.png"  width="40%" height="30%">
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/stepquery_2.png"  width="40%" height="30%">
