@@ -49,7 +49,7 @@ My Title
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/title_2.png"  width="40%" height="30%">
 
 ## Description
-The description component contains explanations about the page subject, or anything else.
+The description component contains explanations about the page topic, or anything else.
 
 _description.txt:_
 ```text
@@ -92,8 +92,8 @@ _query.xml_
 
 > Note that if you use `.txt` file format for XML, you'll have to specify the xml version in the header just like the example above. If you specify the according extension of your query, this addition is no longer mandatory.
 ## Step Query
-The step query component is useful to display step by step a demonstration of a code block. 
-It is composed of a [description](#description) and a [query](#query) for each step.
+The step query component is useful to display a demonstration step by step into a code block. 
+It entails of a [description](#description) and a [query](#query) for each step.
 
 To add this component to the web page, you'll need to create a new folder containing `stepquery` in its name, with an [index](#index) in it to describe the order of the steps. Here is the content of this newly created folder:
 
@@ -138,7 +138,7 @@ To add an image component, simply add the image file into the page directory.
 
 > Don't forget to add the image file name into the index at the position you want it to be displayed.
 ## URI
-This component allow users to put URI to either a file within the page directory, or a URL to a website.
+This component allows users to put URI to either a file within the page directory, or a URL to a website.
 
 
 _uri.txt_
@@ -148,7 +148,7 @@ https://www.website.example.com/test/
 
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/uri.png"  width="40%" height="30%">
 
-> Note that this component will act as the default component for every file specified in the index which are note detected by any else component. (For example `.xml` file which does not contains `query` in its name.)
+> Note that this component will act as the default component for every file specified in the index which are not detected as any other component. (For example an `.xml` file which does not contain `query` in its name.)
 
 # Overview
 
