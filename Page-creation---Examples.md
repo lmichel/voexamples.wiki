@@ -21,16 +21,17 @@ The text files are represented in the form of components, which will be the foll
 
 # How to create a new page of examples
 ## Index
-The index is a text file containing the display order of all the components created for the page, the syntax of this file goes like so:
+The index is a text file providing the display order of all the components created for the page, the syntax of this file goes like so:
 
 _index.txt:_
 ```text
-element-type_name_1
-element-type_name_2
+component_name_1
+component_name_2
 ...
-element-type_name_N 
+component_name_N 
 ```
-> Here, the `element-type_name_1` will be displayed the first and `element-type_name_N` the last.
+> `component` is the name of the component (ex. [index](#index), [query](#query), ...) and `name` can be anything.
+> Here, the `component_name_1` will be displayed the first and `element-type_name_N` the last.
 
 **Be aware that the `index.txt` file is mandatory unless you only have only one or none of the following components:**
 * [Description](#Description)
