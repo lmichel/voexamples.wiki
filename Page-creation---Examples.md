@@ -33,7 +33,7 @@ component_name_N
 > `component` is the name of the component (ex. [index](#index), [query](#query), ...) and `name` can be anything.
 > Here, the `component_name_1` will be displayed the first and `element-type_name_N` the last.
 
-**Be aware that the `index.txt` file is mandatory unless you only have only one or none of the following components:**
+**Be aware that the `index.txt` file is mandatory unless you have only one or none of the following components:**
 * [Description](#Description)
 * [Usage](#Usage)
 * [Query (in .txt format)](#Query)
