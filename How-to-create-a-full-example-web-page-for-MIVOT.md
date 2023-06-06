@@ -55,14 +55,14 @@ _description.txt:_
 ```text
 Here is an awesome description
 
-It can goes on several lines too!
+It can run on several lines too!
 ```
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/description_1.png"  width="60%" height="30%">
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/description_2.png"  width="60%" height="30%">
 
-> You can have as much description componenent as you want in a page, as long as an index file is present and thoses descriptions are described in it.
+> You can have as many description componenents as you want in a page, as long as an index file is present and thoses descriptions are described in it.
 
-> If the name of your component is strictly `description.txt` the content of the file will be displayed as the abstract in the page list (see [this image](https://raw.githubusercontent.com/lmichel/voexamples/julien_dev/wiki_img/description_2.png))
+> If the name of your component is strictly `description.txt` the content of the file will be displayed as a text abstract in the page list (see [this image](https://raw.githubusercontent.com/lmichel/voexamples/julien_dev/wiki_img/description_2.png))
 ## Usage
 The usage component contains explanations about anything, or anything else.
 
@@ -148,7 +148,7 @@ https://www.website.example.com/test/
 
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/uri.png"  width="40%" height="30%">
 
-> Note that this component will act as the default component for every file specified in the index which are not detected as any other component. (For example an `.xml` file which does not contain `query` in its name.)
+> Note that this component will act as the default component for every file specified in the index which are not detected as any "typed" component like [description](#description), [query](#query), [usage](#usage), ... (For example an `.xml` file which does not contain `query` in its name.)
 
 # Overview
 
