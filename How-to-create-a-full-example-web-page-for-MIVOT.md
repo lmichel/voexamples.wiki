@@ -3,6 +3,7 @@
 2. [How to create a new page of examples](#how-to-create-a-new-page-of-examples)
      - [Index](#index)
      - [Title](#title)
+     - [Subtitle](#subtitle)
      - [Description](#description)
      - [Usage](#usage)
      - [Query](#query)
@@ -47,6 +48,15 @@ My Title
 ```
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/title_1.png"  width="40%" height="30%">
 <img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/title_2.png"  width="40%" height="30%">
+
+## Subtitle
+The subtitle component will be a bold text displayed as a section header.
+
+_subtitle.txt:_
+```text
+My Subtitle
+```
+<img src="https://github.com/lmichel/voexamples/blob/julien_dev/wiki_img/subtitle.png"  width="40%" height="30%">
 
 ## Description
 The description component contains explanations about the page topic, or anything else.
